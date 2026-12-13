@@ -5,4 +5,5 @@
 ### Gabriel Moreno Yegres
 
 | # | Assignment | Description |
+|---|------------|-------------|
 | 01 | [P01](./P01) | Blackjack Program |
