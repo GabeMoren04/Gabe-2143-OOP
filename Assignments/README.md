@@ -9,6 +9,7 @@
 | 01 | [P01](./P01) | Blackjack Program |
 | 02 | [P02](./P02/) | Image Tool Part 1 — Argument Parsing and Grayscale |
 | 03 | [P03](./P03/) | Image Tool Part 2 — Filter Pipeline |
+| 04 | [P04](./P04/) | Image Tool Part 3 — Templates, Color, and Kernels |
 | 05 | [W01](./W01/) | Stacks, Queues, and Access Control |
 | 06 | [W02](./W02/) | Streams, Friends, and Constructors |
 | 07 | [W03](./W03/) | Operator Overloading and Copying |
